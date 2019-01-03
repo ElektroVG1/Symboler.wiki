@@ -1,7 +1,5 @@
 # MacOS
 
-![Symbol Library Editor](https://user-images.githubusercontent.com/11685080/50636900-21326400-0f58-11e9-9e10-c94459c5d631.png)
-
 1. Åpne eeschema.app (ligger normalt under applikasjoner -> KiCad, eller bruk ⌘ + mellomrom for å søke)
 ![eeschema, åpningsside](https://user-images.githubusercontent.com/11685080/50636403-3c9c6f80-0f56-11e9-9d18-4fd88c8f4137.png)
 
