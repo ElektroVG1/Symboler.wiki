@@ -10,4 +10,4 @@ Her vil det ligge hvordan man setter opp bibliotekene, noen tips til bruk av sym
 [Fjerne symbolbibliotek fra KiCAD](https://github.com/ElektroVG1/Symboler/wiki/Slette-symbolbibliotek)
 
 # Guider
-[Stor liste med guider](http://kicad-pcb.org/help/tutorials/)
+[liste fra KiCAD sine egne sider](http://kicad-pcb.org/help/tutorials/)
