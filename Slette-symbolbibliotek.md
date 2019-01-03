@@ -1,4 +1,4 @@
-# Mac
+# MacOS
 
 ![Symbol Library Editor](https://user-images.githubusercontent.com/11685080/50636900-21326400-0f58-11e9-9e10-c94459c5d631.png)
 
