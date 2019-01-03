@@ -1,5 +1,5 @@
 
-Det finnes flere måter å legge til biblioteker i KiCAD, her er eksempler på noen:
+Det finnes flere måter å legge til biblioteker i KiCAD, her er en måte:
 
 # Windows
 1. Åpne eeschema.exe ![eeschema, åpningsside](https://user-images.githubusercontent.com/11685080/50647063-f3f5ae00-0f77-11e9-8baf-35cb9019de26.PNG)
