@@ -1,6 +1,6 @@
 Velkommen til ElektroVG1 symbolwikien!
 
-Her vil det ligge hvordan man setter opp bibliotekene, noen tips til bruk av Symbolene og i tillegg referanser til guider for bruk av KiCAD
+Her vil det ligge hvordan man setter opp bibliotekene, noen tips til bruk av symbolene, vanlige feil og i tillegg referanser til guider for bruk av KiCAD
 
 # Oppstart
 
