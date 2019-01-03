@@ -1,1 +1,5 @@
-Velkommen til ElektroVG1 symboler wiki! Her vil det ligge informasjon om hvordan man legger til symbolbibliotekene og mer
+Velkommen til ElektroVG1 symbolwikien!
+
+# Oppstart
+
+[Legge til Symbolbiblioteket](https://github.com/ElektroVG1/Symboler/wiki/Legge-til-symbolbibliotek)
