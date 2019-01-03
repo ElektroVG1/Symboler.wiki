@@ -7,7 +7,7 @@ Her vil det ligge hvordan man setter opp bibliotekene, noen tips til bruk av sym
 [Legge til Symbolbiblioteket](https://github.com/ElektroVG1/Symboler/wiki/Legge-til-symbolbibliotek)
 
 # Bibliotekshandlinger
-[Slette bibliotek](https://github.com/ElektroVG1/Symboler/wiki/Slette-bibliotek)
+[Fjerne symbolbibliotek fra KiCAD](https://github.com/ElektroVG1/Symboler/wiki/Slette-symbolbibliotek)
 
 # Guider
 [Stor liste med guider](http://kicad-pcb.org/help/tutorials/)
