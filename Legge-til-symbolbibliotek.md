@@ -24,6 +24,12 @@ Alternativt, klikk på ikonet for å legge til ett bibliotek:
 
 5. Repeter steg 3. og 4. til alle biblioteksfilene er lagt inn. Bibliotekene er nå lagt til, dette kan bekreftes ved at man vil finne de i symbollisten på venstre side.
 
+Om man oppdaterer biblioteket, eller har "klonet" github-repositoryen og oppdatert den kan det være nødvendig å legge til biblioteket på nytt om det kommer opp feilmelding i KiCAD, for å se hvordan man fjerner biblioteker sjekk: [Slette bibliotek](https://github.com/ElektroVG1/Symboler/wiki/Slette-symbolbibliotek)
+
 ***
 
 # Windows
+
+Om man oppdaterer biblioteket, eller har "klonet" github-repositoryen og oppdatert den kan det være nødvendig å legge til biblioteket på nytt om det kommer opp feilmelding i KiCAD, for å se hvordan man fjerner biblioteker sjekk: [Slette bibliotek](https://github.com/ElektroVG1/Symboler/wiki/Slette-symbolbibliotek)
+
+***
