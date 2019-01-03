@@ -1,5 +1,12 @@
 Velkommen til ElektroVG1 symbolwikien!
 
+Her vil det ligge hvordan man setter opp bibliotekene, noen tips til bruk av Symbolene og i tillegg referanser til guider for bruk av KiCAD
+
 # Oppstart
 
 [Legge til Symbolbiblioteket](https://github.com/ElektroVG1/Symboler/wiki/Legge-til-symbolbibliotek)
+
+# Oppdatere bibliotek
+
+# Guider
+[Stor liste med guider](http://kicad-pcb.org/help/tutorials/)
