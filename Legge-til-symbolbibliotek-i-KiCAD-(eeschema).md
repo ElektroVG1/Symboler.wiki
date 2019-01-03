@@ -27,7 +27,7 @@ Om man oppdaterer biblioteket, eller har "klonet" github-repositoryen og oppdate
 
 ![Manage Symbol Libraries, valgmeny](https://user-images.githubusercontent.com/11685080/50642802-9314a880-0f6c-11e9-975b-f3ebafdd2ccb.png)
 
-3. Velg Global Libraries(1), bibliotekene du har lagt inn vil normalt ligge nederst i menyen. Klikk på browse (2), legg inn biblioteksfilene (`Automasjon.lib , Elenergi_enlinje.lib , Elenergi_flerlinje.lib`). Klikk ok når fullført.
+3. Velg Global Libraries(1), bibliotekene du har lagt inn vil normalt ligge nederst i menyen. Klikk på browse (2), legg inn biblioteksfilene (`Automasjon.lib , Elenergi_enlinje.lib , Elenergi_flerlinje.lib`).
 
 ![Symbol Libraries](https://user-images.githubusercontent.com/11685080/50646294-fce58000-0f75-11e9-8795-7742321b6768.png)
 
