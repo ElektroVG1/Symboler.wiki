@@ -1,3 +1,16 @@
+# Windows
+1. Åpne eeschema.exe ![eeschema, åpningsside](https://user-images.githubusercontent.com/11685080/50647063-f3f5ae00-0f77-11e9-8baf-35cb9019de26.PNG)
+
+2. Velg Preferences i toppmenyen -> Manage Symbol Libraries
+
+![Manage Symbol Libraries, valgmeny](https://user-images.githubusercontent.com/11685080/50647719-97938e00-0f79-11e9-9cd7-6d0b1141243f.PNG)
+
+3. Velg Global Libraries(1), bibliotekene du har lagt inn vil normalt ligge nederst i menyen. Velg biblioteket du ønsker å fjerne (2), velg Remove Library (3). 
+
+![Symbol Libraries](https://user-images.githubusercontent.com/11685080/50648617-ff4ad880-0f7b-11e9-8898-956c6548a0b3.png)
+
+4.  Klikk ok når fullført.
+
 # MacOS
 
 1. Åpne eeschema.app (ligger normalt under applikasjoner -> KiCad, eller bruk ⌘ + mellomrom for å søke)
