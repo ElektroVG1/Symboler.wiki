@@ -24,6 +24,8 @@
 
 ![Symbol Libraries](https://user-images.githubusercontent.com/11685080/50646146-a8420500-0f75-11e9-928a-ec80feb99e8e.png)
 
+4.  Klikk ok når fullført.
+
 PS: Det er mulig å legge til nye biblioteker fra denne menyen også, ved å trykke på browse libraries.
 
 ***
