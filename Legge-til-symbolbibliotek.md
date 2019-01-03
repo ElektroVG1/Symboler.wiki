@@ -1,3 +1,4 @@
+
 Det finnes flere måter å legge til biblioteker i KiCAD, her er eksempler på noen:
 
 # Mac
@@ -22,5 +23,7 @@ Alternativt, klikk på ikonet for å legge til ett bibliotek:
  `Elenergi_enlinje.lib` eller `Elenergi_flerlinje.lib`)
 
 5. Repeter steg 3. og 4. til alle biblioteksfilene er lagt inn. Bibliotekene er nå lagt til, dette kan bekreftes ved at man vil finne de i symbollisten på venstre side.
+
+***
 
 # Windows
