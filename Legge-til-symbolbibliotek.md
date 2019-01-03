@@ -1,7 +1,7 @@
 
 Det finnes flere måter å legge til biblioteker i KiCAD, her er eksempler på noen:
 
-# Mac
+# MacOS
 1. Åpne eeschema.app (ligger normalt under applikasjoner -> KiCad, eller bruk ⌘ + mellomrom for å søke)
 ![eeschema, åpningsside](https://user-images.githubusercontent.com/11685080/50636403-3c9c6f80-0f56-11e9-9d18-4fd88c8f4137.png)
 
